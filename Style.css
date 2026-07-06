@@ -756,7 +756,7 @@ html {
   }
   .code-card {
     width: 88vw;
-    height: clamp(220px, 55vw, 320px);
+    height: clamp(270px, 58vw, 370px);
     margin: 10px auto;
     font-size: clamp(0.85rem, 3.1vw, 1.08rem);
   }
